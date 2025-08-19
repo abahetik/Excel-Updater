@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "Maize Excel Viewer",
+    "slug": "maize-excel-viewer",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#2196F3"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#2196F3"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
